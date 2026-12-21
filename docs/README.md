@@ -1296,6 +1296,10 @@ Webhook payload sample:
 }
 ```
 
+::: tip
+Building a platform that needs to send signed outbound webhooks to your own customers with per-endpoint retries, pacing and a self-serve portal? See how [Macroplane ships outbound webhooks with Webhook Relay](https://webhookrelay.com/blog/macroplane-outbound-webhooks/).
+:::
+
 ### Slack notifications
 
 ![Slack notifications](/img/docs/slack-notifications.png)
